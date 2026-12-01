@@ -9,7 +9,7 @@
   Web Store policy violation.
 -->
 
-**Last updated: 11 November 2026**
+**Last updated: 1 December 2026**
 
 Highlighter is a local-only browser extension. It is built so that the
 question "where did my data go?" has exactly one answer: *nowhere*.
@@ -41,7 +41,7 @@ your own computer inside your Chrome profile:
 | Your notes and tags, and any note you write about a whole page | To show them next to the highlight or page |
 | The page URL, hostname and title | To group highlights by page in the library |
 | The highlight colour and creation time | To render and sort your highlights |
-| Freehand strokes, pen colour/width and PDF page coordinates | To restore drawings on webpages and PDF pages |
+| Freehand strokes, typed margin notes, pen colour/width and PDF page coordinates | To restore drawings and margin notes on webpages and PDF pages |
 | Your settings (theme, panel width, disabled sites, …) | To keep the extension configured the way you like it |
 
 Tracking parameters (`utm_*`, `fbclid`, `gclid` and similar) are stripped from
@@ -61,7 +61,7 @@ campaign links resolves to one entry.
 The PDF viewer requests the document URL you explicitly open from its original
 site. A downloaded copy you choose with the file picker is read locally and
 never uploaded. Annotated-PDF exports are created entirely on your device and
-saved as a separate file with highlights and drawings embedded. The original
+saved as a separate file with highlights, drawings and margin notes embedded. The original
 is unchanged; notes and tags remain in extension storage/JSON backups.
 PDF.js, pdf-lib, fonts, character maps and rendering assets are bundled
 with the extension, not fetched from a CDN. There is no backend, analytics
@@ -118,7 +118,8 @@ option off stops further syncing.
 
 - **Export** — download every highlight as JSON, Markdown, CSV or plain text
   from the extension's options page or side panel. Full JSON backups also
-  preserve drawing geometry; text exports contain drawing labels and notes.
+  preserve drawing geometry; text exports contain drawing labels, margin-note
+  text and notes.
 - **Import** — restore a JSON backup, merging with or replacing what is there.
 - **Delete** — remove a single highlight, everything on one page, or all
   highlights and notes at once from the options page.
